@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ejercisio_tipo_examen/Ejercisio_tipo_examen.vcxproj" />
+</Solution>
